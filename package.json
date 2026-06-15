@@ -1,0 +1,37 @@
+{
+  "name": "@trustygorilla/js-sdk",
+  "version": "1.0.0",
+  "description": "TrustyGorilla feature flag SDK for Node.js (OpenFeature compatible)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@openfeature/server-sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@openfeature/server-sdk": "^1.13.5",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.5",
+    "typescript": "^5.4.5"
+  },
+  "files": [
+    "dist"
+  ],
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
